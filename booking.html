@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basil Town | Booking</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+
+    <!-- LOGO LEFT CORNER -->
+    <a href="index.html" class="logo">
+        <img src="../img/WhatsApp Image 2026-11-25 at 11.32.57.jpeg" alt="Basil Town Logo">
+        <p>Basil Town</p>
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+
+</header>
+
+<section class="section">
+    <h1>Book Your Table</h1>
+
+    <form class="booking-form" id="booking-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="date" required>
+        <input type="time" required>
+        <input type="number" placeholder="Number of Guests"
+               min="1" max="20" required>
+
+        <button type="submit" class="btn">Book Now</button>
+    </form>
+    <p id="booking-message"></p>
+</section>
+
+<footer>
+    <p>© 2026 Basil Town</p>
+</footer>
+
+<script>
+document.getElementById("booking-form").addEventListener(
+    "submit", function(event) {
+        event.preventDefault();
+        document.getElementById("booking-message").textContent =
+            "Booking details received in this demo. Connect a backend to save and confirm bookings.";
+        this.reset();
+    }
+);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,828 @@
+
+/* ==================================
+   BASIL TOWN - GRADIENT THEME
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071b16, #123c30, #071b16);
+    color: #ffffff;
+}
+
+/* HEADER */
+
+.header {
+    background: linear-gradient(90deg, #050b09, #164b39, #050b09);
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #d99a3d;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    background: linear-gradient(90deg, #f5d47a, #d99a3d);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav {
+    display: flex; 
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f5d47a;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: rgba(233, 230, 10, 0.995);
+    background:
+        linear-gradient(90deg, #061c16ed, #164b3970),
+        
+        /* url(../img/WhatsApp Image 2026-11-25 at 11.34.16.jpeg) no-repeat */
+        center/cover;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 6vw, 70px);
+    margin: 20px 0;
+}
+
+.hero-content p {
+    margin-bottom: 15px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #f5d47a, #c78327, #f5d47a);
+    color: #10251d;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ffffff, #f5d47a);
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTION */
+
+.section {
+    padding: 60px 6%;
+    text-align: center;
+}
+
+.section h1,
+.section h2 {
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, #ffffff, #f5d47a);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* GRID */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* CARDS */
+
+.card {
+    background: linear-gradient(145deg, #173d31, #071b16);
+    border: 1px solid #b98b43;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000055;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #d99a3d35;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 15px;
+    color: #f5d47a;
+}
+
+.card a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SEARCH */
+
+.search {
+    width: min(600px, 100%);
+    padding: 14px;
+    margin: 25px 0;
+    border: 1px solid #d99a3d;
+    border-radius: 6px;
+    background: linear-gradient(90deg, #102c23, #1b493a);
+    color: white;
+}
+
+.search::placeholder {
+    color: #dddddd;
+}
+
+/* CATEGORIES */
+
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.category-btn {
+    border: 1px solid #d99a3d;
+    padding: 10px 16px;
+    background: linear-gradient(135deg, #173d31, #071b16);
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.category-btn.active,
+.category-btn:hover {
+    background: linear-gradient(135deg, #f5d47a, #c78327);
+    color: #10251d;
+}
+
+/* FOOD CARDS */
+
+.food-card {
+    background: linear-gradient(145deg, #173d31, #071b16);
+    border: 1px solid #b98b43;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 18px #00000055;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-6px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 15px;
+}
+
+.food-info h3 {
+    min-height: 42px;
+    color: #f5d47a;
+}
+
+.food-info p {
+    margin: 12px 0;
+    color: white;
+}
+
+.price {
+    color: #f5d47a;
+    font-weight: bold;
+}
+
+/* ADD TO CART */
+
+.add-btn {
+    background: linear-gradient(135deg, #f5d47a, #c78327);
+    color: #10251d;
+    padding: 11px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background: linear-gradient(135deg, #ffffff, #f5d47a);
+}
+
+/* ABOUT */
+
+.about-image {
+    width: min(700px, 100%);
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.about-section p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    color: #eeeeee;
+}
+
+/* CONTACT */
+
+.contact-box {
+    padding: 25px;
+    line-height: 2;
+    background: linear-gradient(135deg, #173d31, #071b16);
+    border: 1px solid #d99a3d;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+/* BOOKING */
+
+.booking-form {
+    max-width: 500px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+.booking-form input {
+    padding: 14px;
+    border: 1px solid #d99a3d;
+    border-radius: 5px;
+    width: 100%;
+    background: linear-gradient(90deg, #102c23, #1b493a);
+    color: white;
+}
+
+.booking-form input::placeholder {
+    color: #dddddd;
+}
+
+.booking-form .btn {
+    width: 100%;
+}
+
+/* CART */
+
+#cart-items {
+    max-width: 700px;
+    margin: 25px auto;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background: linear-gradient(90deg, #173d31, #071b16);
+    color: white;
+    border-bottom: 1px solid #d99a3d;
+}
+
+.cart-row button {
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background: linear-gradient(90deg, #050b09, #164b39, #050b09);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    border-top: 2px solid #d99a3d;
+}
+
+/* SOCIAL MEDIA LINKS */
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    transform: translateY(-4px);
+    opacity: 0.85;
+}
+
+.instagram {
+    background: linear-gradient(45deg, #833ab4, #fd1d1d, #fcb045);
+}
+
+.whatsapp {
+    background: linear-gradient(45deg, #075e54, #25d366);
+}
+
+.facebook {
+    background: linear-gradient(45deg, #003f9e, #1877f2);
+}
+
+.zomato {
+    background: linear-gradient(45deg, #8b0000, #e23744);
+}
+
+.social-links i {
+    font-size: 20px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 650px) {
+    .header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .cart-row {
+        flex-wrap: wrap;
+    }
+} */
+
+
+
+/* =================================
+   BASIL TOWN ANIMATIONS
+================================= */
+
+/* 1. Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 2. Page loading animation */
+body {
+    animation: pageLoad 1s ease;
+}
+
+@keyframes pageLoad {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 3. Header animation */
+.header {
+    animation: headerSlide 0.9s ease;
+}
+
+@keyframes headerSlide {
+    from {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* 4. Logo animation */
+.logo {
+    transition: 0.4s ease;
+}
+
+.logo:hover {
+    transform: scale(1.08);
+    text-shadow: 0 0 15px #f5d47a;
+}
+
+/* 5. Navigation animation */
+nav a {
+    position: relative;
+    transition: 0.3s ease;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -6px;
+    background: #f5d47a;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* 6. Hero text animation */
+.hero-content {
+    animation: heroReveal 1.2s ease;
+}
+
+@keyframes heroReveal {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* 7. Button animation */
+.btn,
+.add-btn {
+    transition: all 0.3s ease;
+}
+
+.btn:hover,
+.add-btn:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 8px 20px #d99a3d55;
+}
+
+/* 8. Food card animation */
+.food-card,
+.card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.food-card:hover,
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 12px 30px #d99a3d45;
+}
+
+/* 9. Food image zoom animation */
+.food-card img,
+.card img {
+    transition: transform 0.6s ease;
+}
+
+.food-card:hover img,
+.card:hover img {
+    transform: scale(1.08);
+}
+
+/* 10. Section heading animation */
+.section h1,
+.section h2 {
+    animation: headingGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes headingGlow {
+    from {
+        text-shadow: 0 0 3px #d99a3d;
+    }
+    to {
+        text-shadow: 0 0 15px #f5d47a;
+    }
+}
+
+/* 11. Social media animation */
+.social-links a {
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-7px) rotate(-2deg);
+    box-shadow: 0 8px 20px #00000055;
+}
+
+/* 12. Contact box animation */
+.contact-box {
+    transition: all 0.4s ease;
+}
+
+.contact-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #d99a3d30;
+}
+
+/* 13. Category button animation */
+.category-btn {
+    transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+    transform: scale(1.08);
+}
+
+/* 14. Footer animation */
+footer {
+    transition: 0.4s ease;
+}
+
+footer:hover {
+    box-shadow: 0 -5px 20px #d99a3d25;
+}
+
+/* 15. Booking input animation */
+.booking-form input {
+    transition: all 0.3s ease;
+}
+
+.booking-form input:focus {
+    outline: none;
+    border-color: #f5d47a;
+    box-shadow: 0 0 12px #d99a3d55;
+    transform: scale(1.02);
+}
+
+/* 16. Mobile animation safety */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+/* HEADER */
+.header {
+    background: #182335;
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #e8b45a;
+}
+
+/* LOGO LEFT SIDE */
+.header .logo {
+    display: flex;
+    align-items: center;
+}
+
+.header .logo img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+    background: black;
+}
+
+/* NAVBAR */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ==============================
+   GREEN GRADIENT NAVBAR
+============================== */
+
+.header {
+    background: linear-gradient(
+        120deg,
+        #063d2e,
+        #08734f,
+        #0b4937
+    );
+
+    padding: 10px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 3px solid #d6a84b;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* LOGO */
+.header .logo img {
+    width: 7
+    5px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f5dfaa;
+}
+
+/* NAVIGATION */
+.header nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+/* NAVBAR TEXT */
+.header nav a {
+    color: #fff8e7;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.header nav a:hover {
+    color: #ffd166;
+    transform: translateY(-3px);
+}
+
+/* LOGO TEXT IF USED */
+.header .logo {
+    color: #fff8e7;
+    text-decoration: none;
+}
+
+
+        .about-section {
+            padding: 60px 8%;
+            
+            color:black;
+        }
+
+        .about-heading {
+            text-align: center;
+            color: black;
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .about-subtitle {
+            text-align: center;
+            color: black;
+            font-size: 19px;
+            margin-bottom: 40px;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .about-content img {
+            width: 100%;
+            max-width: 450px;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .about-text h2 {
+            color: black;
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 15px;
+        }
+
+        .about-boxes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .about-card {
+            background: linear-gradient(145deg, #173d31, #071b16);
+            border: 1px solid #b98b43;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .about-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .about-card h2 {
+            color: #08734f;
+            margin-bottom: 15px;
+        }
+
+        .about-card p {
+            line-height: 1.7;
+        }
+
+        .about-footer {
+            background: #063d2e;
+            color: #ffe7e7;
+            padding: 30px;
+            text-align: center;
+        }
+
+        @media(max-width: 768px) {
+            .about-boxes {
+                grid-template-columns: 1fr;
+            }
+
+            .about-heading {
+                font-size: 30px;
+            }
+        }

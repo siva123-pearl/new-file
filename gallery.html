@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basil Town | Gallery</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .gallery-section {
+            padding: 50px 5%;
+            text-align: center;
+            background: #fffaf0;
+        }
+
+        .gallery-section h1 {
+            color: #07543c;
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 35px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: 0.4s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.04);
+        }
+
+        @media(max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 480px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <a href="index.html" class="logo">
+        <img src="img/basil-logo.png" alt="Basil Town Logo">
+    </a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html">Cart 🛒</a>
+    </nav>
+</header>
+
+<section class="gallery-section">
+
+    <h1>Our Restaurant Gallery</h1>
+    <p>Explore the beautiful atmosphere of Basil Town.</p>
+
+    <div class="gallery-grid">
+
+        <img src="gallery/restaurant1.jpg" alt="Restaurant Interior">
+        <img src="gallery/restaurant2.jpg" alt="Restaurant Dining Area">
+        <img src="gallery/restaurant3.jpg" alt="Restaurant Decoration">
+        <img src="gallery/restaurant4.jpg" alt="Restaurant Seating">
+        <img src="gallery/restaurant5.jpg" alt="Restaurant Ambience">
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Basil Town Restaurant. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
